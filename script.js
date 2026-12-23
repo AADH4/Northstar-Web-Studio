@@ -10,6 +10,13 @@ if (menuButton && navigation) {
     navigation.classList.toggle("open", !isOpen);
   });
 
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
   navigation.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       menuButton.setAttribute("aria-expanded", "false");
