@@ -3,211 +3,220 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Northstar Web Studio designs and builds mobile-friendly websites for small businesses in Dallas–Fort Worth and beyond. Request a free project quote.">
-  <meta name="theme-color" content="#101a2b">
-  <title>Northstar Web Studio | Web Design for DFW Small Businesses</title>
+  <meta name="description" content="Northstar Web Studio designs modern, mobile-friendly websites for local shops and service businesses in Dallas–Fort Worth. Request a free, no-obligation quote.">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>Northstar Web Studio | Websites for DFW Local Businesses</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="announcement">
-    <span class="announcement-dot"></span>
-    Independent web design studio · Based in Dallas–Fort Worth
-  </div>
-
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Northstar Web Studio home">
-      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span class="brand-name">northstar<small>WEB STUDIO</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
-      <span></span><span></span>
-    </button>
-    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#process">Process</a>
-      <a class="nav-cta" href="#contact">Get a free quote <span>↗</span></a>
-    </nav>
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Northstar Web Studio home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-name">northstar<small>WEB STUDIO</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Get a free quote <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
 
   <main id="main-content">
-    <section class="hero section-dark">
-      <div class="hero-grid"></div>
-      <div class="hero-content">
-        <div class="eyebrow light"><span class="eyebrow-line"></span> WEB DESIGN FOR SMALL BUSINESSES</div>
-        <h1>Good businesses<br>deserve <em>great</em><br>websites.</h1>
-        <p class="hero-copy">I build modern, mobile-friendly websites that help small businesses in Dallas–Fort Worth showcase their services, earn trust, and make it easier for customers to reach them.</p>
+    <section class="shell hero">
+      <div class="hero-copy">
+        <p class="location-line"><span class="location-dot" aria-hidden="true"></span> Dallas–Fort Worth & beyond</p>
+        <h1>Look as good<br class="desktop-break"> online as you<br class="desktop-break"> do <em>in person.</em></h1>
+        <p class="hero-description">Professional, mobile-friendly websites for independent shops and local businesses. Help customers find you, trust you, and take the next step.</p>
         <div class="hero-actions">
-          <a class="button button-light" href="#contact">Get a free quote <span>↗</span></a>
-          <a class="text-link light-link" href="#work">See website concepts <span>↘</span></a>
+          <a class="button button-primary" href="#contact">Get a free quote <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#work">See my work <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-note"><span class="note-star">✳</span> Responsive design · Clear communication · Remote collaboration</div>
+        <p class="hero-note">Work directly with your designer. No-obligation project quote.</p>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="visual-glow"></div>
-        <div class="browser-card browser-back">
-          <div class="browser-bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div>
-          <div class="browser-skeleton"><b></b><b></b><b></b><div></div><div></div></div>
-        </div>
-        <div class="browser-card browser-front">
-          <div class="browser-bar"><i></i><i></i><i></i><span>Website preview</span></div>
-          <div class="preview-content">
-            <div class="preview-kicker">A BETTER WAY FORWARD</div>
-            <div class="preview-heading">Make your<br><strong>next move.</strong></div>
-            <div class="preview-line"></div>
-            <div class="preview-button"></div>
-            <div class="preview-image"><span>✳</span></div>
+      <div class="hero-visual" aria-label="An illustrative local storefront with an example website design">
+        <img class="storefront-image" src="/assets/storefront.webp" alt="Illustrative brick storefront with a navy awning and warm, welcoming windows" width="512" height="1024" fetchpriority="high">
+        <div class="visual-shade"></div>
+        <div class="storefront-preview" aria-hidden="true">
+          <div class="preview-chrome"><span class="chrome-dots"><i></i><i></i><i></i></span><span>Storefront website concept</span></div>
+          <div class="storefront-browser">
+            <div class="storefront-preview-copy">
+              <span class="storefront-wordmark">the local<span>.</span></span>
+              <strong>Good things<br>close to home.</strong>
+              <span class="mini-copy">Discover what makes us different.</span>
+              <span class="mini-btn">Plan your visit <span>↗</span></span>
+            </div>
+            <img src="/assets/storefront.webp" alt="" width="512" height="1024">
           </div>
+          <div class="storefront-preview-footer"><span>Hours & location</span><span>Services</span><span>Contact</span></div>
         </div>
-        <div class="floating-chip"><span class="chip-check">✓</span> Designed with purpose</div>
-        
-      </div>
-      <div class="hero-bottom"><span>BASED IN DALLAS–FORT WORTH · WORKING REMOTELY</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
-
-    <section class="intro section-pad">
-      <div class="eyebrow"><span class="eyebrow-line"></span> WHY YOUR WEBSITE MATTERS</div>
-      <div class="intro-layout">
-        <h2>Make your first<br>impression <em>count.</em></h2>
-        <div class="intro-copy">
-          <p>Your website is often the first place people meet your business. It should feel like you, make the important things easy to find, and give visitors a clear next step.</p>
-          <p>Northstar makes the process simple: a site that clearly explains your services, looks professional on any device, and gives visitors a way to get in touch.</p>
-          <a class="text-link dark-link" href="#about">About Northstar <span>↗</span></a>
-        </div>
-      </div>
-      <div class="value-strip">
-        <div><strong>Clear by design</strong><small>Easy to understand. Easy to use.</small></div>
-        <div><strong>Mobile-friendly</strong><small>Works on phones, tablets, and desktops.</small></div>
-        <div><strong>Built for inquiries</strong><small>Make it easy for customers to get in touch.</small></div>
       </div>
     </section>
 
-    <section class="work-section section-pad" id="work">
+    <div class="shell audience-strip" aria-label="Who Northstar is designed for">
+      <span>Built for local businesses</span>
+      <div><span>Shops & boutiques</span><span>Cafés & restaurants</span><span>Salons & studios</span><span>Home services</span></div>
+    </div>
+
+    <section class="section shell work-section" id="work">
       <div class="section-heading">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> SELECTED CONCEPTS</div><h2>Ideas made <em>visible.</em></h2></div>
-        <p>Two fictional business website concepts showing how I approach design and organize services around customer needs.</p>
+        <div>
+          <p class="section-kicker">Selected concepts</p>
+          <h2>Good design.<br><em>Real business needs.</em></h2>
+        </div>
+        <p>Two fictional website concepts showing how clear content and thoughtful design help local businesses present their services.</p>
       </div>
       <div class="work-grid">
         <article class="project-card">
-          <div class="project-image greenscape" role="img" aria-label="GreenScape Landscaping concept preview with an earthy green palette and a services-focused homepage">
-            <div class="mock-browser">
-              <div class="mock-top"><span>GREENSCAPE</span><span>LANDSCAPE DESIGN&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span></div>
-              <div class="green-content">
-                <span class="mock-overline">OUTDOOR SPACES, REIMAGINED</span>
-                <strong>Bring your<br>outside to life.</strong>
-                <span class="mock-pill">EXPLORE SERVICES ↗</span>
+          <div class="project-preview green-preview" role="img" aria-label="GreenScape Landscaping fictional website concept with lush garden imagery, a services menu, and a quote button">
+            <div class="project-browser">
+              <div class="preview-chrome"><span class="chrome-dots"><i></i><i></i><i></i></span><span>GreenScape concept</span></div>
+              <div class="project-site green-site" aria-hidden="true">
+                <div class="project-site-nav"><strong>GreenScape<span>✳</span></strong><span>Our work &nbsp; Services</span></div>
+                <div class="project-site-body">
+                  <div class="project-site-copy">
+                    <small>THOUGHTFULLY DESIGNED OUTDOORS</small>
+                    <strong>Make room<br>for nature.</strong>
+                    <p>Beautiful outdoor spaces, made for everyday living.</p>
+                    <span class="mini-btn">Explore services ↗</span>
+                  </div>
+                  <img src="/assets/landscaping.webp" alt="" width="512" height="1024" loading="lazy">
+                </div>
               </div>
-              <div class="green-shape shape-a"></div><div class="green-shape shape-b"></div>
             </div>
-            <span class="project-preview-tag" aria-hidden="true">Concept preview</span>
           </div>
-          <div class="project-meta"><div><span class="project-type">LANDSCAPING · WEBSITE CONCEPT</span><h3>GreenScape Landscaping</h3></div></div>
-          <p class="project-description">A fresh, nature-inspired direction for a landscaping business, with services and contact information front and center.</p>
-          <span class="concept-label">Fictional concept · Live demo coming soon</span>
+          <div class="project-details">
+            <div><p class="project-category">Landscaping and outdoor living</p><h3>GreenScape Landscaping</h3></div>
+            <span class="status-label">Concept</span>
+          </div>
+          <p>A clean, nature-inspired direction with services, project photos and quote requests front and center.</p>
+          <small class="concept-note">Fictional project · Live demo coming soon</small>
         </article>
+
         <article class="project-card">
-          <div class="project-image sparkclean" role="img" aria-label="SparkClean Services concept preview with a soft blue palette and a service-focused homepage">
-            <div class="mock-browser">
-              <div class="mock-top"><span>SPARKCLEAN<span class="spark-star">✳</span></span><span>OUR SERVICES&nbsp;&nbsp; OUR STORY&nbsp;&nbsp; BOOK</span></div>
-              <div class="spark-content">
-                <span class="mock-overline">A FRESH START, EVERY TIME</span>
-                <strong>Come home<br>to <i>clean.</i></strong>
-                <span class="mock-pill">SEE WHAT WE DO ↗</span>
+          <div class="project-preview clean-preview" role="img" aria-label="SparkClean Services fictional website concept with a bright living room, service information, and a booking call to action">
+            <div class="project-browser">
+              <div class="preview-chrome"><span class="chrome-dots"><i></i><i></i><i></i></span><span>SparkClean concept</span></div>
+              <div class="project-site clean-site" aria-hidden="true">
+                <div class="project-site-nav"><strong>SparkClean<span>✦</span></strong><span>Services &nbsp; About</span></div>
+                <div class="project-site-body">
+                  <div class="project-site-copy">
+                    <small>A FRESH START, EVERY TIME</small>
+                    <strong>Come home<br>to clean.</strong>
+                    <p>More time for what matters. A space to feel good in.</p>
+                    <span class="mini-btn">Request a clean ↗</span>
+                  </div>
+                  <img src="/assets/interior.webp" alt="" width="512" height="1024" loading="lazy">
+                </div>
               </div>
-              <div class="spark-circle"></div><div class="spark-square"></div>
             </div>
-            <span class="project-preview-tag" aria-hidden="true">Concept preview</span>
           </div>
-          <div class="project-meta"><div><span class="project-type">HOME SERVICES · WEBSITE CONCEPT</span><h3>SparkClean Services</h3></div></div>
-          <p class="project-description">A friendly, polished concept designed to help a residential cleaning service explain its offering and invite enquiries.</p>
-          <span class="concept-label">Fictional concept · Live demo coming soon</span>
+          <div class="project-details">
+            <div><p class="project-category">Residential cleaning</p><h3>SparkClean Services</h3></div>
+            <span class="status-label">Concept</span>
+          </div>
+          <p>A bright, approachable direction that makes explaining cleaning services and requesting a booking simple.</p>
+          <small class="concept-note">Fictional project · Live demo coming soon</small>
         </article>
       </div>
-      
     </section>
 
-    <section class="services-section section-pad section-dark" id="services">
+    <section class="benefits-section">
+      <div class="shell benefits-layout">
+        <div class="benefits-intro">
+          <p class="section-kicker">Why a website matters</p>
+          <h2>Your best first impression starts <em>before the door opens.</em></h2>
+          <p>Customers often look online before deciding where to go or who to call. Your website should make that decision easier.</p>
+          <a class="button button-light" href="#contact">Let's improve your website <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="benefits-grid">
+          <article><h3>Make it easy to find you.</h3><p>Give visitors your hours, location, service area and contact information in one convenient place.</p></article>
+          <article><h3>Look credible on every device.</h3><p>Present a professional, consistent experience on phones, tablets and computers.</p></article>
+          <article><h3>Show what makes you different.</h3><p>Put real photos, menus, services and your story where customers can easily see them.</p></article>
+          <article><h3>Give customers a next step.</h3><p>Make it simple to call, get directions, request a quote or reach out about an appointment.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell services-section" id="services">
       <div class="section-heading">
-        <div><div class="eyebrow light"><span class="eyebrow-line"></span> WHAT WE CAN DO</div><h2>Everything you need<br>to <em>get online.</em></h2></div>
-        <p>From a new site to a refresh, choose the right starting point for your business.</p>
+        <div><p class="section-kicker">Services</p><h2>A website that fits<br><em>your business.</em></h2></div>
+        <p>A straightforward approach to getting your business online, updating an outdated site, or making your current presence more useful.</p>
       </div>
-      <div class="services-list">
-        <article class="service-row"><div><h3>New business websites</h3><p>A custom, mobile-friendly website with your services, business information, and contact details.</p></div></article>
-        <article class="service-row"><div><h3>One-page websites</h3><p>A focused site for businesses that need a simple, professional online presence.</p></div></article>
-        <article class="service-row"><div><h3>Website redesigns</h3><p>Update an existing website with clearer content, a modern design, and a better mobile experience.</p></div></article>
-        <article class="service-row"><div><h3>Launch support</h3><p>Help connecting your domain, setting up hosting, and getting the finished site online.</p></div></article>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon storefront-icon" aria-hidden="true"><span></span><span></span><span></span></div><h3>Storefront websites</h3><p>A professional home online for shops, cafés, salons, and other independent locations.</p><ul><li>Hours, location and directions</li><li>Menu, product or service highlights</li><li>Mobile-friendly contact information</li></ul></article>
+        <article class="service-card"><div class="service-icon services-icon" aria-hidden="true"><span></span><span></span><span></span></div><h3>Service business websites</h3><p>Simple, focused sites for local contractors, home services, and appointment-based businesses.</p><ul><li>Services and service areas</li><li>Project galleries or examples</li><li>Quote and inquiry forms</li></ul></article>
+        <article class="service-card"><div class="service-icon refresh-icon" aria-hidden="true"><span>↗</span></div><h3>Redesign & launch support</h3><p>Refresh an existing website or launch a new site with a thoughtful, modern direction.</p><ul><li>Clearer layouts and navigation</li><li>Mobile usability improvements</li><li>Hosting and domain guidance</li></ul></article>
       </div>
-      <div class="services-bottom"><span>NOT SURE WHAT YOU NEED?</span><a class="text-link light-link" href="#contact">Let's figure it out together <span>↗</span></a></div>
+      <p class="services-note">Not sure what you need? <a href="#contact">Let's talk about your business <span aria-hidden="true">↗</span></a></p>
     </section>
 
-    <section class="about-section section-pad" id="about">
-      <div class="about-visual">
-        <div class="about-orbit"></div><div class="about-star">✳</div>
-        <div class="about-statement">A clearer<br>way to<br><em>show up.</em></div>
-        <span class="about-side-label">NORTHSTAR WEB STUDIO · EST. 2026</span>
-      </div>
-      <div class="about-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT WEB DESIGN STUDIO</div>
-        <h2>Good work deserves<br>a good <em>home online.</em></h2>
-        <p>Northstar Web Studio is an independent, North Texas-based web design studio. I work remotely with small businesses and keep the process straightforward so you know what to expect.</p>
-        <p>My focus is on practical websites that help people understand what you offer and get in touch. You'll work directly with me from the first conversation through launch.</p>
-        <div class="about-signoff"><span class="signoff-mark">N.</span><span><strong>Northstar Web Studio</strong><small>Thoughtful websites for what's next.</small></span></div>
+    <section class="process-section" id="process">
+      <div class="shell section">
+        <div class="section-heading"><div><p class="section-kicker">The process</p><h2>From first hello<br><em>to launch.</em></h2></div><p>You'll know what you're getting, how the project is progressing, and what's needed from you along the way.</p></div>
+        <div class="process-grid">
+          <article><span class="process-number">01</span><h3>Discover</h3><p>Tell me about your business, goals and existing website. I'll recommend an approach and provide a quote.</p></article>
+          <article><span class="process-number">02</span><h3>Design</h3><p>I'll create a visual direction and layout, then share it so you can give feedback.</p></article>
+          <article><span class="process-number">03</span><h3>Build</h3><p>I'll develop the approved design and check that it works across screen sizes.</p></article>
+          <article><span class="process-number">04</span><h3>Launch</h3><p>We'll review the final site, make agreed revisions, and get it ready to go live.</p></article>
+        </div>
+        <div class="about-band" id="about">
+          <div class="about-brand" aria-hidden="true"><span>✳</span></div>
+          <div><h3>Local roots. Direct collaboration.</h3><p>Northstar is an independent web design studio based in North Texas. Work directly with me throughout the project, all online.</p></div>
+          <a class="button button-outline" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
-    <section class="process-section section-pad" id="process">
-      <div class="section-heading">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> HOW IT COMES TOGETHER</div><h2>A simple path<br>from idea to <em>online.</em></h2></div>
-        <p>Work directly with me at every step, from your first inquiry through launch.</p>
-      </div>
-      <div class="process-grid">
-        <article><span class="process-number">01</span><div class="process-icon">⌕</div><h3>Discover</h3><p>I'll learn about your business, discuss your goals, and provide a quote before you commit.</p></article>
-        <article><span class="process-number">02</span><div class="process-icon">✳</div><h3>Design</h3><p>I'll create a design and share it with you for feedback before development.</p></article>
-        <article><span class="process-number">03</span><div class="process-icon">⌘</div><h3>Develop</h3><p>I'll build the approved design and check how it works on different screen sizes.</p></article>
-        <article><span class="process-number">04</span><div class="process-icon">↗</div><h3>Deliver</h3><p>We'll review your site together, make agreed revisions, and prepare it for launch.</p></article>
+    <section class="section shell faq-section">
+      <div><p class="section-kicker">Questions</p><h2>Getting started<br><em>is simple.</em></h2></div>
+      <div class="faq-list">
+        <details><summary>How much does a website cost?</summary><p>Pricing depends on the number of pages, content and features your business needs. I'll provide a clear quote before we start, with no obligation.</p></details>
+        <details><summary>Do we need to meet in person?</summary><p>No. We can work together entirely online, through email or an agreed video call.</p></details>
+        <details><summary>Can you redesign my existing website?</summary><p>Yes. Share your current website when you reach out, and we can discuss what could be improved and whether a refresh or rebuild makes sense.</p></details>
+        <details><summary>Do you help with hosting and domains?</summary><p>Yes. We can discuss hosting and domain options before the project starts, and I'll help prepare your site for launch.</p></details>
       </div>
     </section>
 
     <section class="contact-section section-dark" id="contact">
-      <div class="contact-glow"></div>
-      <div class="contact-inner">
-        <div class="eyebrow light"><span class="eyebrow-line"></span> HAVE A PROJECT IN MIND?</div>
-        <h2>Let's get your<br>business <em>online.</em></h2>
-        <p>Tell me a little about your business and what you're looking for. I'll get back to you to discuss the project and put together a free quote.</p>
-        <p class="contact-detail">No obligation · Remote projects welcome</p>
-        <p class="business-email">Prefer email? <a href="mailto:northstarwebstudio44@gmail.com">northstarwebstudio44@gmail.com</a></p>
-      </div>
-      <form class="inquiry-form" name="project-inquiry" method="POST" action="/thanks.html" data-netlify="true" data-netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="project-inquiry">
-        <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
-        <h3>Request a free quote</h3>
-        <div class="form-grid">
-          <label for="client-name">Your name <span aria-hidden="true">*</span><input id="client-name" name="name" autocomplete="name" required maxlength="100"></label>
-          <label for="business-name">Business name <span aria-hidden="true">*</span><input id="business-name" name="business" autocomplete="organization" required maxlength="150"></label>
-          <label for="client-email">Email <span aria-hidden="true">*</span><input id="client-email" type="email" name="email" autocomplete="email" required maxlength="254"></label>
-          <label for="project-type">Project type <span aria-hidden="true">*</span><select id="project-type" name="project-type" required><option value="" disabled selected>Select a project</option><option>New website</option><option>One-page website</option><option>Website redesign</option><option>Not sure yet</option></select></label>
+      <div class="shell contact-layout">
+        <div class="contact-inner">
+          <p class="section-kicker">Let's get started</p>
+          <h2>Ready to look<br>better <em>online?</em></h2>
+          <p>Share a little about your business and what you'd like your website to do. I'll follow up to discuss the project and put together a free quote.</p>
+          <p class="contact-detail">No obligation. All online.</p>
+          <p class="business-email">Prefer email? <a href="mailto:northstarwebstudio44@gmail.com">northstarwebstudio44@gmail.com</a></p>
         </div>
-        <label for="project-details">Tell me about your project <span aria-hidden="true">*</span><textarea id="project-details" name="message" rows="4" placeholder="What does your business do? What would you like your website to include?" required maxlength="3000"></textarea></label>
-        <p class="form-note">* Required fields. Please don't include sensitive information.</p>
-        <button class="button button-light" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
-      </form>
+        <form class="inquiry-form" name="project-inquiry" method="POST" action="/thanks.html" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="project-inquiry">
+          <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+          <h3>Request a free quote</h3>
+          <div class="form-grid">
+            <label for="client-name">Your name <span aria-hidden="true">*</span><input id="client-name" name="name" autocomplete="name" required maxlength="100"></label>
+            <label for="business-name">Business name <span aria-hidden="true">*</span><input id="business-name" name="business" autocomplete="organization" required maxlength="150"></label>
+            <label for="client-email">Email <span aria-hidden="true">*</span><input id="client-email" type="email" name="email" autocomplete="email" required maxlength="254"></label>
+            <label for="project-type">Project type <span aria-hidden="true">*</span><select id="project-type" name="project-type" required><option value="" disabled selected>Select a project</option><option>New website</option><option>One-page website</option><option>Website redesign</option><option>Not sure yet</option></select></label>
+          </div>
+          <label for="project-details">Tell me about your project <span aria-hidden="true">*</span><textarea id="project-details" name="message" rows="4" placeholder="What does your business do? What would you like your website to include?" required maxlength="3000"></textarea></label>
+          <p class="form-note">* Required fields. Please don't include sensitive information.</p>
+          <button class="button button-primary" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#top">
-      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-      <span class="brand-name">northstar<small>WEB STUDIO</small></span>
-    </a>
-    <span class="footer-center">Thoughtful websites for what's next.</span>
-    <div class="footer-right"><span>© <span id="year">2026</span> NORTHSTAR WEB STUDIO</span><a href="#top">BACK TO TOP ↑</a></div>
+    <div class="shell footer-inner">
+      <a class="brand" href="#top" aria-label="Northstar Web Studio home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">northstar<small>WEB STUDIO</small></span></a>
+      <p>Independent web design • Dallas–Fort Worth</p>
+      <div><span>© <span id="year">2026</span> Northstar Web Studio</span><a href="#top">Back to top ↑</a></div>
+    </div>
   </footer>
 </body>
 </html>
