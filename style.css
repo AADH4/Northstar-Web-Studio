@@ -295,3 +295,8 @@ p { color: var(--muted); }
   .process-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+
+/* Linked live portfolio demos */
+.project-preview .project-browser { transition: transform .2s ease; }
+.project-preview:hover .project-browser { transform: scale(1.025); }
+.demo-link { display: inline-flex; margin-top: 15px; min-height: 42px; border-color: #bec8d8; color: var(--blue); }
